@@ -1,0 +1,196 @@
+{
+  "organization": {
+    "name": "TechCorp Inc.",
+    "domain": "techcorp.com",
+    "total_employees": 17
+  },
+  "employees": [
+    {
+      "id": "emp001",
+      "username": "jdoe",
+      "email": "john.doe@techcorp.com",
+      "full_name": "John Doe",
+      "title": "Chief Executive Officer",
+      "department": "Executive",
+      "manager_id": null,
+      "direct_reports": ["emp002", "emp003", "emp004"],
+      "location": "San Francisco, CA"
+    },
+    {
+      "id": "emp002",
+      "username": "asmith",
+      "email": "alice.smith@techcorp.com",
+      "full_name": "Alice Smith",
+      "title": "VP of Engineering",
+      "department": "Engineering",
+      "manager_id": "emp001",
+      "direct_reports": ["emp005", "emp006"],
+      "location": "San Francisco, CA"
+    },
+    {
+      "id": "emp003",
+      "username": "bjohnson",
+      "email": "bob.johnson@techcorp.com",
+      "full_name": "Bob Johnson",
+      "title": "VP of Sales",
+      "department": "Sales",
+      "manager_id": "emp001",
+      "direct_reports": ["emp007", "emp008"],
+      "location": "New York, NY"
+    },
+    {
+      "id": "emp004",
+      "username": "cwilliams",
+      "email": "carol.williams@techcorp.com",
+      "full_name": "Carol Williams",
+      "title": "VP of Operations",
+      "department": "Operations",
+      "manager_id": "emp001",
+      "direct_reports": ["emp009"],
+      "location": "Austin, TX"
+    },
+    {
+      "id": "emp005",
+      "username": "dbrown",
+      "email": "david.brown@techcorp.com",
+      "full_name": "David Brown",
+      "title": "Engineering Manager",
+      "department": "Engineering",
+      "manager_id": "emp002",
+      "direct_reports": ["emp010", "emp011", "emp012"],
+      "location": "San Francisco, CA"
+    },
+    {
+      "id": "emp006",
+      "username": "emiller",
+      "email": "emma.miller@techcorp.com",
+      "full_name": "Emma Miller",
+      "title": "QA Manager",
+      "department": "Engineering",
+      "manager_id": "emp002",
+      "direct_reports": ["emp013"],
+      "location": "Seattle, WA"
+    },
+    {
+      "id": "emp007",
+      "username": "fgarcia",
+      "email": "frank.garcia@techcorp.com",
+      "full_name": "Frank Garcia",
+      "title": "Sales Manager - East",
+      "department": "Sales",
+      "manager_id": "emp003",
+      "direct_reports": ["emp014", "emp015"],
+      "location": "New York, NY"
+    },
+    {
+      "id": "emp008",
+      "username": "gmartinez",
+      "email": "grace.martinez@techcorp.com",
+      "full_name": "Grace Martinez",
+      "title": "Sales Manager - West",
+      "department": "Sales",
+      "manager_id": "emp003",
+      "direct_reports": ["emp016"],
+      "location": "Los Angeles, CA"
+    },
+    {
+      "id": "emp009",
+      "username": "hlee",
+      "email": "henry.lee@techcorp.com",
+      "full_name": "Henry Lee",
+      "title": "HR Manager",
+      "department": "Operations",
+      "manager_id": "emp004",
+      "direct_reports": ["emp017"],
+      "location": "Austin, TX"
+    },
+    {
+      "id": "emp010",
+      "username": "iwilson",
+      "email": "isabel.wilson@techcorp.com",
+      "full_name": "Isabel Wilson",
+      "title": "Senior Software Engineer",
+      "department": "Engineering",
+      "manager_id": "emp005",
+      "direct_reports": [],
+      "location": "San Francisco, CA"
+    },
+    {
+      "id": "emp011",
+      "username": "janderson",
+      "email": "james.anderson@techcorp.com",
+      "full_name": "James Anderson",
+      "title": "Software Engineer",
+      "department": "Engineering",
+      "manager_id": "emp005",
+      "direct_reports": [],
+      "location": "Remote"
+    },
+    {
+      "id": "emp012",
+      "username": "kthomas",
+      "email": "kate.thomas@techcorp.com",
+      "full_name": "Kate Thomas",
+      "title": "Software Engineer",
+      "department": "Engineering",
+      "manager_id": "emp005",
+      "direct_reports": [],
+      "location": "San Francisco, CA"
+    },
+    {
+      "id": "emp013",
+      "username": "ltaylor",
+      "email": "luke.taylor@techcorp.com",
+      "full_name": "Luke Taylor",
+      "title": "QA Engineer",
+      "department": "Engineering",
+      "manager_id": "emp006",
+      "direct_reports": [],
+      "location": "Seattle, WA"
+    },
+    {
+      "id": "emp014",
+      "username": "mmoore",
+      "email": "maria.moore@techcorp.com",
+      "full_name": "Maria Moore",
+      "title": "Account Executive",
+      "department": "Sales",
+      "manager_id": "emp007",
+      "direct_reports": [],
+      "location": "New York, NY"
+    },
+    {
+      "id": "emp015",
+      "username": "njackson",
+      "email": "nathan.jackson@techcorp.com",
+      "full_name": "Nathan Jackson",
+      "title": "Account Executive",
+      "department": "Sales",
+      "manager_id": "emp007",
+      "direct_reports": [],
+      "location": "Boston, MA"
+    },
+    {
+      "id": "emp016",
+      "username": "omartin",
+      "email": "olivia.martin@techcorp.com",
+      "full_name": "Olivia Martin",
+      "title": "Account Executive",
+      "department": "Sales",
+      "manager_id": "emp008",
+      "direct_reports": [],
+      "location": "San Diego, CA"
+    },
+    {
+      "id": "emp017",
+      "username": "pwhite",
+      "email": "peter.white@techcorp.com",
+      "full_name": "Peter White",
+      "title": "HR Specialist",
+      "department": "Operations",
+      "manager_id": "emp009",
+      "direct_reports": [],
+      "location": "Austin, TX"
+    }
+  ]
+}
